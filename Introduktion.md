@@ -16,4 +16,4 @@ Det følgende skal i læse og se igennem inden undervisningen. Det er ok hvis i 
 Læs: [6 sider om Operativsystemer](https://kea-fronter.itslearning.com/TreeLinks/TreeLinks/Index/0a56f1a1-8c43-4287-b32e-b527b8611de3?sourceElementId=1213110&showContent=False) (20:00)
 Se: 
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/XaGXPObx2Gs?si=sjo6LjDiFh0rM6YF" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
